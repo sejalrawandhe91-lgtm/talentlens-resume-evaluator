@@ -9,8 +9,11 @@ Evidence-Led Scoring: Ranks candidates with overall match %, sub-scores (Skills,
 Needs Review Tracking: Flags unreadable or scanned/empty files separately.
 1-Click Sample Data: Click Try sample data in the 01 / INPUT card to test the full workflow immediately.
 Optional LLM Mode: Works out of the box using the built-in local evaluation engine, or click Private session in the header to supply an OpenAI API key for gpt-4o-mini scoring.
-Run Locally
-bash
+
+
+
+
+Run Locally bash
 npm install
 npm start
 
